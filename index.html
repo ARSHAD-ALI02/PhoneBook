@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>PhoneBook Of Redmi-13</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/724/724664.png" type="image/png">
+</head>
+
+<body>
+
+   <div class="app-container">
+    <h1>📱 My PhoneBook</h1>
+    
+
+    <div class="nav-bar">
+        <button onclick="showSection('addSection')">➕ Add</button>
+        <button onclick="showSection('searchSection')">🔍 Search</button>
+        <button onclick="showSection('updateSection')">✏️ Update</button>
+    </div>
+
+    <div id="addSection" class="section">
+        <h2>Add New Contact</h2>
+        <div class="input-group">
+            <input type="text" placeholder="Enter Name" id="nameInput"><br>
+            <input type="text" placeholder="Phone Number" id="phoneInput"><br>
+            <input type="text" placeholder="Address" id="addressInput"><br>
+            <button onclick="addContact()" class="add-btn">Save Contact</button>
+        </div>
+    </div>
+
+    <div id="searchSection" class="section" style="display:none;">
+        <h2>Search Contacts</h2>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="🔍 Search Contact..." onkeyup="searchContact()">
+        </div>
+        <div id="contactList"></div>
+    </div>
+
+    <div id="updateSection" class="section" style="display:none;">
+    <h2>Update Contact</h2>
+    
+    <input type="hidden" id="editIndex"> 
+
+    <div class="input-group">
+        <input type="text" placeholder="Name" id="updateName"><br>
+        <input type="text" placeholder="Phone" id="updatePhone"><br>
+        <input type="text" placeholder="Address" id="updateAddress"><br>
+ 
+        
+        <button onclick="saveUpdate()" class="add-btn">Update Now</button>
+    </div>
+</div>
+
+</div>
+
+    <script src="Script.js"></script>
+
+</body>
+</html>
+
